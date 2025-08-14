@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plats Régime - BIOSEN-100</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=100&h=60&fit=crop" alt="BIOSEN-100" class="logo-img">
+                <span class="logo-text">BIOSEN-100</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Accueil</a></li>
+                <li><a href="produits.html" class="nav-link">Produits</a></li>
+                <li><a href="plats-regime.html" class="nav-link active">Plats régime</a></li>
+                <li><a href="dietetiques.html" class="nav-link">Diététiques</a></li>
+                <li><a href="a-propos.html" class="nav-link">À propos</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-cart">
+                <button id="cart-btn" class="cart-button">
+                    <span class="cart-icon">🛒</span>
+                    <span id="cart-count" class="cart-count">0</span>
+                </button>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Plats Régime Personnalisés</h1>
+            <p>Des repas équilibrés adaptés à vos objectifs nutritionnels</p>
+        </div>
+    </section>
+
+    <!-- Plats régime -->
+    <section class="diet-meals">
+        <div class="container">
+            <div class="meals-grid">
+                <div class="meal-card">
+                    <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=400&h=250&fit=crop" alt="Plat minceur">
+                    <div class="meal-info">
+                        <h3>Menu Minceur</h3>
+                        <div class="nutrition-info">
+                            <span class="calories">450 kcal</span>
+                            <span class="protein">35g protéines</span>
+                            <span class="carbs">25g glucides</span>
+                            <span class="fat">12g lipides</span>
+                        </div>
+                        <p>Plat équilibré spécialement conçu pour la perte de poids. Riche en protéines maigres et légumes frais.</p>
+                        <ul class="meal-features">
+                            <li>✓ Faible en calories</li>
+                            <li>✓ Riche en fibres</li>
+                            <li>✓ Protéines de qualité</li>
+                        </ul>
+                        <div class="meal-price">8 000 FCFA</div>
+                        <button class="add-to-cart-btn" data-name="Menu Minceur" data-price="8000" data-category="Plat régime">
+                            <span class="btn-text">Ajouter au panier</span>
+                            <span class="btn-icon">+</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="meal-card">
+                    <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=400&h=250&fit=crop" alt="Plat prise de poids">
+                    <div class="meal-info">
+                        <h3>Menu Prise de Poids</h3>
+                        <div class="nutrition-info">
+                            <span class="calories">750 kcal</span>
+                            <span class="protein">45g protéines</span>
+                            <span class="carbs">65g glucides</span>
+                            <span class="fat">25g lipides</span>
+                        </div>
+                        <p>Repas nutritif pour une prise de poids saine. Riche en bonnes calories et nutriments essentiels.</p>
+                        <ul class="meal-features">
+                            <li>✓ Haute valeur nutritive</li>
+                            <li>✓ Protéines complètes</li>
+                            <li>✓ Glucides complexes</li>
+                        </ul>
+                        <div class="meal-price">10 000 FCFA</div>
+                        <button class="add-to-cart-btn" data-name="Menu Prise de Poids" data-price="10000" data-category="Plat régime">
+                            <span class="btn-text">Ajouter au panier</span>
+                            <span class="btn-icon">+</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="meal-card">
+                    <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=400&h=250&fit=crop" alt="Plat ventre plat">
+                    <div class="meal-info">
+                        <h3>Menu Ventre Plat</h3>
+                        <div class="nutrition-info">
+                            <span class="calories">380 kcal</span>
+                            <span class="protein">28g protéines</span>
+                            <span class="carbs">20g glucides</span>
+                            <span class="fat">18g lipides</span>
+                        </div>
+                        <p>Repas anti-ballonnements avec des aliments faciles à digérer pour un ventre plat.</p>
+                        <ul class="meal-features">
+                            <li>✓ Anti-ballonnements</li>
+                            <li>✓ Facilite la digestion</li>
+                            <li>✓ Réduit l'inflammation</li>
+                        </ul>
+                        <div class="meal-price">9 000 FCFA</div>
+                        <button class="add-to-cart-btn" data-name="Menu Ventre Plat" data-price="9000" data-category="Plat régime">
+                            <span class="btn-text">Ajouter au panier</span>
+                            <span class="btn-icon">+</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="meal-card">
+                    <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=400&h=250&fit=crop" alt="Plat détox">
+                    <div class="meal-info">
+                        <h3>Menu Détox</h3>
+                        <div class="nutrition-info">
+                            <span class="calories">320 kcal</span>
+                            <span class="protein">22g protéines</span>
+                            <span class="carbs">30g glucides</span>
+                            <span class="fat">8g lipides</span>
+                        </div>
+                        <p>Plat purificateur riche en antioxydants pour nettoyer l'organisme naturellement.</p>
+                        <ul class="meal-features">
+                            <li>✓ Riche en antioxydants</li>
+                            <li>✓ Purifie l'organisme</li>
+                            <li>✓ Booste l'énergie</li>
+                        </ul>
+                        <div class="meal-price">7 500 FCFA</div>
+                        <button class="add-to-cart-btn" data-name="Menu Détox" data-price="7500" data-category="Plat régime">
+                            <span class="btn-text">Ajouter au panier</span>
+                            <span class="btn-icon">+</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="meal-card">
+                    <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=400&h=250&fit=crop" alt="Plat équilibré">
+                    <div class="meal-info">
+                        <h3>Menu Équilibré</h3>
+                        <div class="nutrition-info">
+                            <span class="calories">550 kcal</span>
+                            <span class="protein">32g protéines</span>
+                            <span class="carbs">45g glucides</span>
+                            <span class="fat">20g lipides</span>
+                        </div>
+                        <p>Repas parfaitement équilibré pour maintenir une alimentation saine au quotidien.</p>
+                        <ul class="meal-features">
+                            <li>✓ Parfaitement équilibré</li>
+                            <li>✓ Tous les macronutriments</li>
+                            <li>✓ Satisfaisant et nutritif</li>
+                        </ul>
+                        <div class="meal-price">8 500 FCFA</div>
+                        <button class="add-to-cart-btn" data-name="Menu Équilibré" data-price="8500" data-category="Plat régime">
+                            <span class="btn-text">Ajouter au panier</span>
+                            <span class="btn-icon">+</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="meal-card">
+                    <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=400&h=250&fit=crop" alt="Plat sportif">
+                    <div class="meal-info">
+                        <h3>Menu Sportif</h3>
+                        <div class="nutrition-info">
+                            <span class="calories">650 kcal</span>
+                            <span class="protein">50g protéines</span>
+                            <span class="carbs">55g glucides</span>
+                            <span class="fat">18g lipides</span>
+                        </div>
+                        <p>Repas optimisé pour les sportifs avec un apport élevé en protéines et énergie.</p>
+                        <ul class="meal-features">
+                            <li>✓ Haute teneur en protéines</li>
+                            <li>✓ Énergie durable</li>
+                            <li>✓ Récupération musculaire</li>
+                        </ul>
+                        <div class="meal-price">12 000 FCFA</div>
+                        <button class="add-to-cart-btn" data-name="Menu Sportif" data-price="12000" data-category="Plat régime">
+                            <span class="btn-text">Ajouter au panier</span>
+                            <span class="btn-icon">+</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section personnalisation -->
+    <section class="customization">
+        <div class="container">
+            <div class="customization-content">
+                <h2>Personnalisation de vos plats</h2>
+                <p>Chaque plat peut être adapté selon vos préférences et objectifs spécifiques.</p>
+                <div class="customization-features">
+                    <div class="feature">
+                        <div class="feature-icon">🥗</div>
+                        <h3>Adaptation aux objectifs</h3>
+                        <p>Nous ajustons les portions et ingrédients selon votre objectif de poids.</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">🥕</div>
+                        <h3>Ingrédients locaux</h3>
+                        <p>Utilisation d'ingrédients frais et locaux pour un maximum de saveur.</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">👨‍🍳</div>
+                        <h3>Préparation fraîche</h3>
+                        <p>Tous nos plats sont préparés le jour même de la livraison.</p>
+                    </div>
+                </div>
+                <div class="cta-section">
+                    <h3>Besoin d'un programme alimentaire personnalisé ?</h3>
+                    <p>Contactez nos nutritionnistes pour un programme sur mesure</p>
+                    <a href="https://wa.me/221777587340?text=Bonjour, je souhaite un programme alimentaire personnalisé" class="btn btn-whatsapp" target="_blank">
+                        💬 Consulter un nutritionniste
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>BIOSEN-100</h3>
+                    <p>Votre partenaire pour une vie saine et équilibrée avec des produits bio de qualité.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Liens rapides</h3>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="produits.html">Produits</a></li>
+                        <li><a href="plats-regime.html">Plats régime</a></li>
+                        <li><a href="a-propos.html">À propos</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p>📞 +221 77 758 73 40</p>
+                    <p>📞 +221 78 200 79 36</p>
+                    <p>💬 WhatsApp disponible 7j/7</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 BIOSEN-100. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

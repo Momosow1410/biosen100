@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nos Produits - BIOSEN-100</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=100&h=60&fit=crop" alt="BIOSEN-100" class="logo-img">
+                <span class="logo-text">BIOSEN-100</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Accueil</a></li>
+                <li><a href="produits.html" class="nav-link active">Produits</a></li>
+                <li><a href="plats-regime.html" class="nav-link">Plats régime</a></li>
+                <li><a href="dietetiques.html" class="nav-link">Diététiques</a></li>
+                <li><a href="a-propos.html" class="nav-link">À propos</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-cart">
+                <button id="cart-btn" class="cart-button">
+                    <span class="cart-icon">🛒</span>
+                    <span id="cart-count" class="cart-count">0</span>
+                </button>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Nos Produits Bio</h1>
+            <p>Découvrez notre gamme complète de produits naturels pour atteindre vos objectifs</p>
+        </div>
+    </section>
+
+    <!-- Gammes de produits -->
+    <section class="products">
+        <div class="container">
+            <!-- Gamme d'Urgence -->
+            <div class="product-range">
+                <h2 class="range-title">Gamme d'Urgence</h2>
+                <div class="products-grid">
+                    <div class="product-card">
+                        <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop" alt="Urgence 1">
+                        <div class="product-info">
+                            <h3>Ultra Brûleur Express</h3>
+                            <p>Solution rapide pour perte de poids urgente</p>
+                            <div class="product-price">25 000 FCFA</div>
+                            <button class="add-to-cart-btn" data-name="Ultra Brûleur Express" data-price="25000" data-category="Urgence">
+                                <span class="btn-text">Ajouter au panier</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop" alt="Urgence 2">
+                        <div class="product-info">
+                            <h3>Détox Express 24h</h3>
+                            <p>Nettoyage rapide de l'organisme</p>
+                            <div class="product-price">20 000 FCFA</div>
+                            <button class="add-to-cart-btn" data-name="Détox Express 24h" data-price="20000" data-category="Urgence">
+                                <span class="btn-text">Ajouter au panier</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop" alt="Urgence 3">
+                        <div class="product-info">
+                            <h3>Coupe-Faim Immédiat</h3>
+                            <p>Contrôle instantané de l'appétit</p>
+                            <div class="product-price">18 000 FCFA</div>
+                            <button class="add-to-cart-btn" data-name="Coupe-Faim Immédiat" data-price="18000" data-category="Urgence">
+                                <span class="btn-text">Ajouter au panier</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop" alt="Urgence 4">
+                        <div class="product-info">
+                            <h3>Métabolisme Turbo</h3>
+                            <p>Accélération métabolique rapide</p>
+                            <div class="product-price">22 000 FCFA</div>
+                            <button class="add-to-cart-btn" data-name="Métabolisme Turbo" data-price="22000" data-category="Urgence">
+                                <span class="btn-text">Ajouter au panier</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop" alt="Urgence 5">
+                        <div class="product-info">
+                            <h3>Dégonflement Rapide</h3>
+                            <p>Réduction immédiate des ballonnements</p>
+                            <div class="product-price">19 000 FCFA</div>
+                            <button class="add-to-cart-btn" data-name="Dégonflement Rapide" data-price="19000" data-category="Urgence">
+                                <span class="btn-text">Ajouter au panier</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop" alt="Urgence 6">
+                        <div class="product-info">
+                            <h3>Pack Urgence Complet</h3>
+                            <p>Solution complète pour résultats immédiats</p>
+                            <div class="product-price">45 000 FCFA</div>
+                            <button class="add-to-cart-btn" data-name="Pack Urgence Complet" data-price="45000" data-category="Urgence">
+                                <span class="btn-text">Ajouter au panier</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gamme Minceur -->
+            <div class="product-range">
+                <h2 class="range-title">Gamme Minceur</h2>
+                <div class="products-grid">
+                    <div class="product-card">
+                        <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop" alt="Minceur 1">
+                        <div class="product-info">
+                            <h3>Brûleur de Graisse Pro</h3>
+                            <p>Brûleur de graisse naturel puissant</p>
+                            <div class="product-price">28 000 FCFA</div>
+                            <button class="add-to-cart-btn" data-name="Brûleur de Graisse Pro" data-price="28000" data-category="Minceur">
+                                <span class="btn-text">Ajouter au panier</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop" alt="Minceur 2">
+                        <div class="product-info">
+                            <h3>Thé Minceur Bio</h3>
+                            <p>Thé aux plantes pour perte de poids</p>
+                            <div class="product-price">15 000 FCFA</div>
+                            <button class="add-to-cart-btn" data-name="Thé Minceur Bio" data-price="15000" data-category="Minceur">
+                                <span class="btn-text">Ajouter au panier</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop" alt="Minceur 3">
+                        <div class="product-info">
+                            <h3>Capteur de Graisses</h3>
+                            <p>Bloque l'absorption des graisses</p>
+                            <div class="product-price">24 000 FCFA</div>
+                            <button class="add-to-cart-btn" data-name="Capteur de Graisses" data-price="24000" data-category="Minceur">
+                                <span class="btn-text">Ajouter au panier</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop" alt="Minceur 4">
+                        <div class="product-info">
+                            <h3>Draineur Naturel</h3>
+                            <p>Élimination des toxines et rétention d'eau</p>
+                            <div class="product-price">21 000 FCFA</div>
+                            <button class="add-to-cart-btn" data-name="Draineur Naturel" data-price="21000" data-category="Minceur">
+                                <span class="btn-text">Ajouter au panier</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop" alt="Minceur 5">
+                        <div class="product-info">
+                            <h3>Shake Protéiné Minceur</h3>
+                            <p>Substitut de repas riche en protéines</p>
+                            <div class="product-price">26 000 FCFA</div>
+                            <button class="add-to-cart-btn" data-name="Shake Protéiné Minceur" data-price="26000" data-category="Minceur">
+                                <span class="btn-text">Ajouter au panier</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop" alt="Minceur 6">
+                        <div class="product-info">
+                            <h3>Pack Minceur 30 jours</h3>
+                            <p>Programme complet de perte de poids</p>
+                            <div class="product-price">65 000 FCFA</div>
+                            <button class="add-to-cart-btn" data-name="Pack Minceur 30 jours" data-price="65000" data-category="Minceur">
+                                <span class="btn-text">Ajouter au panier</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gamme Ventre plat -->
+            <div class="product-range">
+                <h2 class="range-title">Gamme Ventre plat</h2>
+                <div class="products-grid">
+                    <div class="product-card">
+                        <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop" alt="Ventre plat 1">
+                        <div class="product-info">
+                            <h3>Brûleur Ventre Ciblé</h3>
+                            <p>Brûleur spécifique pour la graisse abdominale</p>
+                            <div class="product-price">30 000 FCFA</div>
+                            <button class="add-to-cart-btn" data-name="Brûleur Ventre Ciblé" data-price="30000" data-category="Ventre plat">
+                                <span class="btn-text">Ajouter au panier</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop" alt="Ventre plat 2">
+                        <div class="product-info">
+                            <h3>Anti-Ballonnements Plus</h3>
+                            <p>Réduction des ballonnements et gaz</p>
+                            <div class="product-price">18 000 FCFA</div>
+                            <button class="add-to-cart-btn" data-name="Anti-Ballonnements Plus" data-price="18000" data-category="Ventre plat">
+                                <span class="btn-text">Ajouter au panier</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop" alt="Ventre plat 3">
+                        <div class="product-info">
+                            <h3>Digestif Optimal</h3>
+                            <p>Amélioration de la digestion</p>
+                            <div class="product-price">22 000 FCFA</div>
+                            <button class="add-to-cart-btn" data-name="Digestif Optimal" data-price="22000" data-category="Ventre plat">
+                                <span class="btn-text">Ajouter au panier</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop" alt="Ventre plat 4">
+                        <div class="product-info">
+                            <h3>Ventre Plat Express</h3>
+                            <p>Résultats visibles en 7 jours</p>
+                            <div class="product-price">35 000 FCFA</div>
+                            <button class="add-to-cart-btn" data-name="Ventre Plat Express" data-price="35000" data-category="Ventre plat">
+                                <span class="btn-text">Ajouter au panier</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop" alt="Ventre plat 5">
+                        <div class="product-info">
+                            <h3>Ceinture Amincissante Bio</h3>
+                            <p>Gel naturel pour affiner la taille</p>
+                            <div class="product-price">25 000 FCFA</div>
+                            <button class="add-to-cart-btn" data-name="Ceinture Amincissante Bio" data-price="25000" data-category="Ventre plat">
+                                <span class="btn-text">Ajouter au panier</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop" alt="Ventre plat 6">
+                        <div class="product-info">
+                            <h3>Pack Ventre Plat Complet</h3>
+                            <p>Programme complet ventre plat 21 jours</p>
+                            <div class="product-price">58 000 FCFA</div>
+                            <button class="add-to-cart-btn" data-name="Pack Ventre Plat Complet" data-price="58000" data-category="Ventre plat">
+                                <span class="btn-text">Ajouter au panier</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gamme Prise de poids -->
+            <div class="product-range">
+                <h2 class="range-title">Gamme Prise de poids</h2>
+                <div class="products-grid">
+                    <div class="product-card">
+                        <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop" alt="Prise de poids 1">
+                        <div class="product-info">
+                            <h3>Gainer Naturel Bio</h3>
+                            <p>Prise de poids saine et naturelle</p>
+                            <div class="product-price">32 000 FCFA</div>
+                            <button class="add-to-cart-btn" data-name="Gainer Naturel Bio" data-price="32000" data-category="Prise de poids">
+                                <span class="btn-text">Ajouter au panier</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop" alt="Prise de poids 2">
+                        <div class="product-info">
+                            <h3>Stimulant d'Appétit</h3>
+                            <p>Augmente naturellement l'appétit</p>
+                            <div class="product-price">24 000 FCFA</div>
+                            <button class="add-to-cart-btn" data-name="Stimulant d'Appétit" data-price="24000" data-category="Prise de poids">
+                                <span class="btn-text">Ajouter au panier</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop" alt="Prise de poids 3">
+                        <div class="product-info">
+                            <h3>Protéines Végétales +</h3>
+                            <p>Protéines 100% végétales pour grossir</p>
+                            <div class="product-price">28 000 FCFA</div>
+                            <button class="add-to-cart-btn" data-name="Protéines Végétales +" data-price="28000" data-category="Prise de poids">
+                                <span class="btn-text">Ajouter au panier</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop" alt="Prise de poids 4">
+                        <div class="product-info">
+                            <h3>Complexe Vitamines</h3>
+                            <p>Vitamines pour prise de poids saine</p>
+                            <div class="product-price">20 000 FCFA</div>
+                            <button class="add-to-cart-btn" data-name="Complexe Vitamines" data-price="20000" data-category="Prise de poids">
+                                <span class="btn-text">Ajouter au panier</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop" alt="Prise de poids 5">
+                        <div class="product-info">
+                            <h3>Masse Musculaire Pro</h3>
+                            <p>Développement de la masse maigre</p>
+                            <div class="product-price">35 000 FCFA</div>
+                            <button class="add-to-cart-btn" data-name="Masse Musculaire Pro" data-price="35000" data-category="Prise de poids">
+                                <span class="btn-text">Ajouter au panier</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop" alt="Prise de poids 6">
+                        <div class="product-info">
+                            <h3>Pack Prise de Poids 60j</h3>
+                            <p>Programme complet 2 mois</p>
+                            <div class="product-price">75 000 FCFA</div>
+                            <button class="add-to-cart-btn" data-name="Pack Prise de Poids 60j" data-price="75000" data-category="Prise de poids">
+                                <span class="btn-text">Ajouter au panier</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gamme Détox -->
+            <div class="product-range">
+                <h2 class="range-title">Gamme Détox</h2>
+                <div class="products-grid">
+                    <div class="product-card">
+                        <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop" alt="Détox 1">
+                        <div class="product-info">
+                            <h3>Détox Complet 7 jours</h3>
+                            <p>Nettoyage profond de l'organisme</p>
+                            <div class="product-price">28 000 FCFA</div>
+                            <button class="add-to-cart-btn detox-product" data-name="Détox Complet 7 jours" data-price="28000" data-category="Détox">
+                                <span class="btn-text">Ajouter au panier</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop" alt="Détox 2">
+                        <div class="product-info">
+                            <h3>Thé Détox Premium</h3>
+                            <p>Thé aux herbes purifiantes</p>
+                            <div class="product-price">16 000 FCFA</div>
+                            <button class="add-to-cart-btn detox-product" data-name="Thé Détox Premium" data-price="16000" data-category="Détox">
+                                <span class="btn-text">Ajouter au panier</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop" alt="Détox 3">
+                        <div class="product-info">
+                            <h3>Purificateur Hépatique</h3>
+                            <p>Nettoyage du foie et des reins</p>
+                            <div class="product-price">25 000 FCFA</div>
+                            <button class="add-to-cart-btn detox-product" data-name="Purificateur Hépatique" data-price="25000" data-category="Détox">
+                                <span class="btn-text">Ajouter au panier</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop" alt="Détox 4">
+                        <div class="product-info">
+                            <h3>Détox Intestinal</h3>
+                            <p>Nettoyage intestinal en profondeur</p>
+                            <div class="product-price">22 000 FCFA</div>
+                            <button class="add-to-cart-btn detox-product" data-name="Détox Intestinal" data-price="22000" data-category="Détox">
+                                <span class="btn-text">Ajouter au panier</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop" alt="Détox 5">
+                        <div class="product-info">
+                            <h3>Antioxydant Suprême</h3>
+                            <p>Protection contre les radicaux libres</p>
+                            <div class="product-price">30 000 FCFA</div>
+                            <button class="add-to-cart-btn detox-product" data-name="Antioxydant Suprême" data-price="30000" data-category="Détox">
+                                <span class="btn-text">Ajouter au panier</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop" alt="Détox 6">
+                        <div class="product-info">
+                            <h3>Pack Détox Intégral</h3>
+                            <p>Programme détox complet 21 jours</p>
+                            <div class="product-price">55 000 FCFA</div>
+                            <button class="add-to-cart-btn detox-product" data-name="Pack Détox Intégral" data-price="55000" data-category="Détox">
+                                <span class="btn-text">Ajouter au panier</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gamme Classique -->
+            <div class="product-range">
+                <h2 class="range-title">Gamme Classique</h2>
+                <div class="products-grid">
+                    <div class="product-card">
+                        <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop" alt="Classique 1">
+                        <div class="product-info">
+                            <h3>Multivitamines Bio</h3>
+                            <p>Complément nutritionnel quotidien</p>
+                            <div class="product-price">18 000 FCFA</div>
+                            <button class="add-to-cart-btn" data-name="Multivitamines Bio" data-price="18000" data-category="Classique">
+                                <span class="btn-text">Ajouter au panier</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop" alt="Classique 2">
+                        <div class="product-info">
+                            <h3>Oméga 3 Naturel</h3>
+                            <p>Acides gras essentiels</p>
+                            <div class="product-price">22 000 FCFA</div>
+                            <button class="add-to-cart-btn" data-name="Oméga 3 Naturel" data-price="22000" data-category="Classique">
+                                <span class="btn-text">Ajouter au panier</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop" alt="Classique 3">
+                        <div class="product-info">
+                            <h3>Probiotiques Plus</h3>
+                            <p>Santé intestinale et digestive</p>
+                            <div class="product-price">26 000 FCFA</div>
+                            <button class="add-to-cart-btn" data-name="Probiotiques Plus" data-price="26000" data-category="Classique">
+                                <span class="btn-text">Ajouter au panier</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop" alt="Classique 4">
+                        <div class="product-info">
+                            <h3>Collagène Naturel</h3>
+                            <p>Beauté et santé de la peau</p>
+                            <div class="product-price">32 000 FCFA</div>
+                            <button class="add-to-cart-btn" data-name="Collagène Naturel" data-price="32000" data-category="Classique">
+                                <span class="btn-text">Ajouter au panier</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop" alt="Classique 5">
+                        <div class="product-info">
+                            <h3>Magnésium Bio</h3>
+                            <p>Anti-stress et récupération</p>
+                            <div class="product-price">20 000 FCFA</div>
+                            <button class="add-to-cart-btn" data-name="Magnésium Bio" data-price="20000" data-category="Classique">
+                                <span class="btn-text">Ajouter au panier</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop" alt="Classique 6">
+                        <div class="product-info">
+                            <h3>Pack Bien-être Quotidien</h3>
+                            <p>Ensemble pour la santé au quotidien</p>
+                            <div class="product-price">48 000 FCFA</div>
+                            <button class="add-to-cart-btn" data-name="Pack Bien-être Quotidien" data-price="48000" data-category="Classique">
+                                <span class="btn-text">Ajouter au panier</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal Panier -->
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Mon Panier</h2>
+            <div id="cart-items"></div>
+            <div class="cart-total">
+                <strong>Total: <span id="cart-total">0</span> FCFA</strong>
+            </div>
+            <div class="cart-actions">
+                <button id="checkout-btn" class="btn btn-primary">Passer à la commande</button>
+                <button id="clear-cart-btn" class="btn btn-secondary">Vider le panier</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Message d'alerte Détox -->
+    <div id="detox-alert" class="alert alert-warning" style="display: none;">
+        <div class="alert-content">
+            <h3>⚠️ Attention - Produit Détox</h3>
+            <p>Le Détox peut provoquer diarrhée et maux intenses car il nettoie tout l'estomac. Ne le prendre que si vous êtes à la maison, pas au travail.</p>
+            <div class="alert-actions">
+                <button id="detox-confirm" class="btn btn-primary">J'ai compris</button>
+                <button id="detox-cancel" class="btn btn-secondary">Annuler</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>BIOSEN-100</h3>
+                    <p>Votre partenaire pour une vie saine et équilibrée avec des produits bio de qualité.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Liens rapides</h3>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="produits.html">Produits</a></li>
+                        <li><a href="plats-regime.html">Plats régime</a></li>
+                        <li><a href="a-propos.html">À propos</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p>📞 +221 77 758 73 40</p>
+                    <p>📞 +221 78 200 79 36</p>
+                    <p>💬 WhatsApp disponible 7j/7</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 BIOSEN-100. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - BIOSEN-100</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=100&h=60&fit=crop" alt="BIOSEN-100" class="logo-img">
+                <span class="logo-text">BIOSEN-100</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Accueil</a></li>
+                <li><a href="produits.html" class="nav-link">Produits</a></li>
+                <li><a href="plats-regime.html" class="nav-link">Plats régime</a></li>
+                <li><a href="dietetiques.html" class="nav-link">Diététiques</a></li>
+                <li><a href="a-propos.html" class="nav-link">À propos</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+            </ul>
+            <div class="nav-cart">
+                <button id="cart-btn" class="cart-button">
+                    <span class="cart-icon">🛒</span>
+                    <span id="cart-count" class="cart-count">0</span>
+                </button>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Contactez-nous</h1>
+            <p>Notre équipe est là pour vous accompagner dans votre parcours bien-être</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact">
+        <div class="container">
+            <div class="contact-container">
+                <!-- Informations de contact -->
+                <div class="contact-info">
+                    <h2>Parlons de vos objectifs</h2>
+                    <p>Nos conseillers spécialisés sont à votre disposition pour vous accompagner et répondre à toutes vos questions.</p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="method-icon">💬</div>
+                            <div class="method-info">
+                                <h3>WhatsApp</h3>
+                                <p>Contactez-nous directement sur WhatsApp pour un conseil immédiat</p>
+                                <div class="contact-details">
+                                    <a href="https://wa.me/221777587340" target="_blank" class="contact-link">+221 77 758 73 40</a>
+                                    <a href="https://wa.me/221782007936" target="_blank" class="contact-link">+221 78 200 79 36</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-method">
+                            <div class="method-icon">📞</div>
+                            <div class="method-info">
+                                <h3>Téléphone</h3>
+                                <p>Appelez-nous pour une consultation téléphonique personnalisée</p>
+                                <div class="contact-details">
+                                    <span>+221 77 758 73 40</span>
+                                    <span>+221 78 200 79 36</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-method">
+                            <div class="method-icon">⏰</div>
+                            <div class="method-info">
+                                <h3>Horaires</h3>
+                                <p>Notre équipe est disponible pour vous conseiller</p>
+                                <div class="contact-details">
+                                    <span>Lundi - Vendredi: 8h - 19h</span>
+                                    <span>Samedi - Dimanche: 9h - 17h</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="quick-actions">
+                        <h3>Actions rapides</h3>
+                        <div class="quick-buttons">
+                            <a href="https://wa.me/221777587340?text=Bonjour, je souhaite des informations sur vos produits" class="btn btn-whatsapp" target="_blank">
+                                💬 Info produits
+                            </a>
+                            <a href="https://wa.me/221777587340?text=Bonjour, j'aimerais avoir un conseil nutritionnel personnalisé" class="btn btn-secondary" target="_blank">
+                                🍎 Conseil nutrition
+                            </a>
+                            <a href="https://wa.me/221777587340?text=Bonjour, je voudrais passer une commande" class="btn btn-outline" target="_blank">
+                                🛒 Passer commande
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formulaire de contact -->
+                <div class="contact-form-section">
+                    <div class="form-container">
+                        <h2>Écrivez-nous</h2>
+                        <p>Remplissez le formulaire ci-dessous et nous vous répondrons rapidement</p>
+                        
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-group">
+                                <label for="contactName">Nom complet *</label>
+                                <input type="text" id="contactName" name="contactName" required>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="contactPhone">Téléphone *</label>
+                                    <input type="tel" id="contactPhone" name="contactPhone" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="contactAge">Âge</label>
+                                    <input type="number" id="contactAge" name="contactAge" min="15" max="80">
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contactSubject">Sujet de votre demande *</label>
+                                <select id="contactSubject" name="contactSubject" required>
+                                    <option value="">Choisir un sujet</option>
+                                    <option value="Information produits">Information sur les produits</option>
+                                    <option value="Conseil nutritionnel">Demande de conseil nutritionnel</option>
+                                    <option value="Commande">Passer une commande</option>
+                                    <option value="Suivi commande">Suivi d'une commande</option>
+                                    <option value="Programme personnalisé">Programme personnalisé</option>
+                                    <option value="Autre">Autre demande</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group" id="objectiveGroup" style="display: none;">
+                                <label for="contactObjective">Votre objectif principal</label>
+                                <select id="contactObjective" name="contactObjective">
+                                    <option value="">Choisir un objectif</option>
+                                    <option value="Perte de poids">Perte de poids</option>
+                                    <option value="Prise de poids">Prise de poids</option>
+                                    <option value="Ventre plat">Ventre plat</option>
+                                    <option value="Détox">Détox et purification</option>
+                                    <option value="Bien-être général">Bien-être général</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contactMessage">Votre message *</label>
+                                <textarea id="contactMessage" name="contactMessage" rows="5" required placeholder="Décrivez votre demande ou posez vos questions..."></textarea>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="contactConsent" name="contactConsent" required>
+                                    <span class="checkbox-custom"></span>
+                                    J'accepte d'être contacté par WhatsApp ou téléphone concernant ma demande *
+                                </label>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-large">
+                                <span class="btn-icon">📨</span>
+                                Envoyer via WhatsApp
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq">
+        <div class="container">
+            <h2>Questions Fréquemment Posées</h2>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Vos produits sont-ils vraiment 100% bio ?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Oui, tous nos produits sont certifiés bio et fabriqués à partir d'ingrédients naturels soigneusement sélectionnés. Nous travaillons uniquement avec des fournisseurs certifiés.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Combien de temps faut-il pour voir des résultats ?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Les premiers résultats sont généralement visibles dès la première semaine d'utilisation. Pour des résultats optimaux et durables, nous recommandons un programme de 3 mois minimum.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Y a-t-il des effets secondaires ?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Nos produits étant 100% naturels, ils sont généralement très bien tolérés. Cependant, nous recommandons toujours de consulter un professionnel de santé avant de commencer tout programme.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Livrez-vous partout au Sénégal ?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Oui, nous livrons dans toutes les régions du Sénégal. Les délais de livraison varient de 24h à 72h selon votre localisation.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Proposez-vous un suivi personnalisé ?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolument ! Chaque client bénéficie d'un suivi personnalisé avec nos conseillers spécialisés pour optimiser les résultats et ajuster le programme si nécessaire.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Acceptez-vous les paiements par mobile money ?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Oui, nous acceptons tous les moyens de paiement locaux incluant Orange Money, Wave, et Free Money pour votre confort.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>BIOSEN-100</h3>
+                    <p>Votre partenaire pour une vie saine et équilibrée avec des produits bio de qualité.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Liens rapides</h3>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="produits.html">Produits</a></li>
+                        <li><a href="plats-regime.html">Plats régime</a></li>
+                        <li><a href="a-propos.html">À propos</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p>📞 +221 77 758 73 40</p>
+                    <p>📞 +221 78 200 79 36</p>
+                    <p>💬 WhatsApp disponible 7j/7</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 BIOSEN-100. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Panier - BIOSEN-100</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=100&h=60&fit=crop" alt="BIOSEN-100" class="logo-img">
+                <span class="logo-text">BIOSEN-100</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Accueil</a></li>
+                <li><a href="produits.html" class="nav-link">Produits</a></li>
+                <li><a href="plats-regime.html" class="nav-link">Plats régime</a></li>
+                <li><a href="dietetiques.html" class="nav-link">Diététiques</a></li>
+                <li><a href="a-propos.html" class="nav-link">À propos</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-cart">
+                <button id="cart-btn" class="cart-button">
+                    <span class="cart-icon">🛒</span>
+                    <span id="cart-count" class="cart-count">0</span>
+                </button>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Mon Panier</h1>
+            <p>Finalisez votre commande et obtenez des conseils personnalisés</p>
+        </div>
+    </section>
+
+    <!-- Panier et formulaire -->
+    <section class="checkout">
+        <div class="container">
+            <div class="checkout-container">
+                <!-- Panier -->
+                <div class="cart-section">
+                    <h2>Vos produits</h2>
+                    <div id="cart-items-list">
+                        <!-- Les produits seront ajoutés ici par JavaScript -->
+                    </div>
+                    <div class="cart-summary">
+                        <div class="total-line">
+                            <span>Total:</span>
+                            <span id="total-amount" class="total-price">0 FCFA</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formulaire de commande -->
+                <div class="order-form-section">
+                    <h2>Informations de commande</h2>
+                    <form id="order-form">
+                        <div class="form-group">
+                            <label for="fullName">Nom complet *</label>
+                            <input type="text" id="fullName" name="fullName" required>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="age">Âge *</label>
+                                <input type="number" id="age" name="age" min="15" max="80" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="gender">Genre *</label>
+                                <select id="gender" name="gender" required>
+                                    <option value="">Choisir</option>
+                                    <option value="Homme">Homme</option>
+                                    <option value="Femme">Femme</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="currentWeight">Poids actuel (kg) *</label>
+                            <input type="number" id="currentWeight" name="currentWeight" min="30" max="200" step="0.1" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="objective">Objectif principal *</label>
+                            <select id="objective" name="objective" required>
+                                <option value="">Choisir votre objectif</option>
+                                <option value="Perte de poids">Perte de poids</option>
+                                <option value="Prise de poids">Prise de poids</option>
+                                <option value="Ventre plat">Ventre plat</option>
+                                <option value="Programme régime">Programme régime</option>
+                            </select>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group" id="weightLossGroup" style="display: none;">
+                                <label for="weightToLose">Poids à perdre (kg)</label>
+                                <input type="number" id="weightToLose" name="weightToLose" min="1" max="50" step="0.1">
+                            </div>
+                            <div class="form-group" id="weightGainGroup" style="display: none;">
+                                <label for="weightToGain">Poids à prendre (kg)</label>
+                                <input type="number" id="weightToGain" name="weightToGain" min="1" max="30" step="0.1">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="isPregnant">Enceinte ? *</label>
+                            <select id="isPregnant" name="isPregnant" required>
+                                <option value="">Choisir</option>
+                                <option value="Non">Non</option>
+                                <option value="Oui">Oui</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group" id="pregnancyMonthsGroup" style="display: none;">
+                            <label for="pregnancyMonths">Combien de mois ? *</label>
+                            <select id="pregnancyMonths" name="pregnancyMonths">
+                                <option value="">Choisir</option>
+                                <option value="1">1 mois</option>
+                                <option value="2">2 mois</option>
+                                <option value="3">3 mois</option>
+                                <option value="4">4 mois</option>
+                                <option value="5">5 mois</option>
+                                <option value="6">6 mois</option>
+                                <option value="7">7 mois</option>
+                                <option value="8">8 mois</option>
+                                <option value="9">9 mois</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="hasDisease">Maladies chroniques ? *</label>
+                            <select id="hasDisease" name="hasDisease" required>
+                                <option value="">Choisir</option>
+                                <option value="Non">Non</option>
+                                <option value="Oui">Oui</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group" id="diseaseDetailsGroup" style="display: none;">
+                            <label for="diseaseDetails">Précisez lesquelles *</label>
+                            <textarea id="diseaseDetails" name="diseaseDetails" rows="3" placeholder="Décrivez vos maladies chroniques..."></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="isBreastfeeding">Allaitement ? *</label>
+                            <select id="isBreastfeeding" name="isBreastfeeding" required>
+                                <option value="">Choisir</option>
+                                <option value="Non">Non</option>
+                                <option value="Oui">Oui</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="additionalNotes">Message ou demande particulière</label>
+                            <textarea id="additionalNotes" name="additionalNotes" rows="4" placeholder="Partagez toute information supplémentaire..."></textarea>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary btn-large">
+                                <span class="btn-icon">📱</span>
+                                Commander via WhatsApp
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Message d'alerte pour panier vide -->
+    <div id="empty-cart-alert" class="alert alert-info" style="display: none;">
+        <div class="alert-content">
+            <h3>🛒 Votre panier est vide</h3>
+            <p>Ajoutez des produits à votre panier pour pouvoir passer commande.</p>
+            <div class="alert-actions">
+                <a href="produits.html" class="btn btn-primary">Voir nos produits</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>BIOSEN-100</h3>
+                    <p>Votre partenaire pour une vie saine et équilibrée avec des produits bio de qualité.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Liens rapides</h3>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="produits.html">Produits</a></li>
+                        <li><a href="plats-regime.html">Plats régime</a></li>
+                        <li><a href="a-propos.html">À propos</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p>📞 +221 77 758 73 40</p>
+                    <p>📞 +221 78 200 79 36</p>
+                    <p>💬 WhatsApp disponible 7j/7</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 BIOSEN-100. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
